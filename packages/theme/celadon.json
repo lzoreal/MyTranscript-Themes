@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "celadon",
+  "name": "青瓷",
+  "author": "MyTranscript",
+  "readonly": false,
+  "light": {
+    "bg": "#eef2ec",
+    "panel": "#f8faf5",
+    "ink": "#1c2621",
+    "accent": "#3f6b58"
+  },
+  "dark": {
+    "bg": "#0f1613",
+    "panel": "#18221d",
+    "ink": "#dfe9e3",
+    "accent": "#87b8a1"
+  },
+  "style": {
+    "radius": 14,
+    "card_radius": 22,
+    "serif": true,
+    "shadow": 0.7
+  },
+  "effects": {
+    "background": "glow",
+    "intensity": 0.35
+  }
+}

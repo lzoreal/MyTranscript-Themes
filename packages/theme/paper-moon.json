@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "paper-moon",
+  "name": "纸月",
+  "author": "MyTranscript",
+  "readonly": false,
+  "light": {
+    "bg": "#f4efe6",
+    "panel": "#fffaf0",
+    "ink": "#241f18",
+    "accent": "#8b5a2b"
+  },
+  "dark": {
+    "bg": "#17130f",
+    "panel": "#221c16",
+    "ink": "#efe4d2",
+    "accent": "#d9a15b"
+  },
+  "style": {
+    "radius": 10,
+    "card_radius": 18,
+    "serif": true,
+    "shadow": 0.7
+  },
+  "effects": {
+    "background": "grain",
+    "intensity": 0.12
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "midnight-ink",
+  "name": "夜墨",
+  "author": "MyTranscript",
+  "readonly": false,
+  "light": {
+    "bg": "#f2f4f8",
+    "panel": "#ffffff",
+    "ink": "#141a24",
+    "accent": "#3c5e9c"
+  },
+  "dark": {
+    "bg": "#0a0d13",
+    "panel": "#121824",
+    "ink": "#e6ebf4",
+    "accent": "#7fa3e0"
+  },
+  "style": {
+    "radius": 14,
+    "card_radius": 20,
+    "serif": false,
+    "shadow": 0.7
+  },
+  "effects": {
+    "background": "glow",
+    "intensity": 0.3
+  }
+}

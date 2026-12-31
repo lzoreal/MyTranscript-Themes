@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "sakura-night",
+  "name": "绯夜",
+  "author": "MyTranscript",
+  "readonly": false,
+  "light": {
+    "bg": "#faf1f3",
+    "panel": "#fff8f9",
+    "ink": "#2b1a20",
+    "accent": "#b04468"
+  },
+  "dark": {
+    "bg": "#160f14",
+    "panel": "#22161d",
+    "ink": "#f3e3ea",
+    "accent": "#e58aa7"
+  },
+  "style": {
+    "radius": 16,
+    "card_radius": 24,
+    "serif": false,
+    "shadow": 0.7
+  },
+  "effects": {
+    "background": "grain",
+    "intensity": 0.16
+  }
+}
