@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "kind": "lyric",
+  "id": "circle",
+  "name": "圆封面",
+  "style": "circle",
+  "follow_player": false,
+  "lyric_style": {
+    "layout": "paper",
+    "align": "center",
+    "highlight": "gradient",
+    "effect": "none",
+    "effect_intensity": 0.0,
+    "sizes": {
+      "current": 1.32,
+      "other": 0.86
+    }
+  }
+}

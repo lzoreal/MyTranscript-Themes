@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "kind": "lyric",
+  "id": "immersive",
+  "name": "沉浸",
+  "style": "immersive",
+  "follow_player": false,
+  "lyric_style": {
+    "layout": "scroll",
+    "align": "center",
+    "highlight": "line",
+    "effect": "glow",
+    "effect_intensity": 0.42,
+    "sizes": {
+      "current": 1.46,
+      "other": 0.8
+    }
+  }
+}

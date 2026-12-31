@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-31T00:00:00+08:00",
+  "items": [
+    {
+      "kind": "player",
+      "id": "apple",
+      "name": "Apple",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/player/apple.webp",
+      "download": "packages/player/apple.json",
+      "size": 94,
+      "sha256": "e33fcd46a956ac24503aa5f4f0172f96c69ee729e0313348eee7a668fab02a67"
+    },
+    {
+      "kind": "player",
+      "id": "expressive",
+      "name": "表现力",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/player/expressive.webp",
+      "download": "packages/player/expressive.json",
+      "size": 108,
+      "sha256": "1ecef65b66205a6a934227fe90bae9163a769146efa0202384bfc166c10c8750"
+    },
+    {
+      "kind": "player",
+      "id": "classic",
+      "name": "经典",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/player/classic.webp",
+      "download": "packages/player/classic.json",
+      "size": 99,
+      "sha256": "50d352f6810c1b36c62cb8ad31b3ddb211f738b60a7cb76ce7e62ad617606945"
+    },
+    {
+      "kind": "player",
+      "id": "circle",
+      "name": "圆封面",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/player/circle.webp",
+      "download": "packages/player/circle.json",
+      "size": 100,
+      "sha256": "69e3ea4e0286a79d020fd948d352ee69c9e374571cff5e10b85984de2ca4e737"
+    },
+    {
+      "kind": "player",
+      "id": "immersive",
+      "name": "沉浸",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/player/immersive.webp",
+      "download": "packages/player/immersive.json",
+      "size": 103,
+      "sha256": "2c52fcfd591978596897d0fc435334d6c40ad3c1d76e8337b9768ba7ce4cad0c"
+    },
+    {
+      "kind": "lyric",
+      "id": "auto",
+      "name": "跟随播放器",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/lyric/auto.webp",
+      "download": "packages/lyric/auto.json",
+      "size": 126,
+      "sha256": "d47526fd2a41c4532a6a83be2c38d193f185a7cd1481965e0277115d8c0d1ebf"
+    },
+    {
+      "kind": "lyric",
+      "id": "apple",
+      "name": "Apple",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/lyric/apple.webp",
+      "download": "packages/lyric/apple.json",
+      "size": 330,
+      "sha256": "130d6d439ee2ea5587b825326a86305791618c72ff02c91da5c3a23188614c13"
+    },
+    {
+      "kind": "lyric",
+      "id": "expressive",
+      "name": "表现力",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/lyric/expressive.webp",
+      "download": "packages/lyric/expressive.json",
+      "size": 347,
+      "sha256": "7ec4d49d6ee908eb44fa2e91731e42184dc26e63bf7e1bb05f9010a1fa94da05"
+    },
+    {
+      "kind": "lyric",
+      "id": "classic",
+      "name": "经典",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/lyric/classic.webp",
+      "download": "packages/lyric/classic.json",
+      "size": 332,
+      "sha256": "b0a78fc1a18f8a6cd4f67bee99eeac3f9304426d183dade1c9d5ad358938634e"
+    },
+    {
+      "kind": "lyric",
+      "id": "circle",
+      "name": "圆封面",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/lyric/circle.webp",
+      "download": "packages/lyric/circle.json",
+      "size": 339,
+      "sha256": "af130eff52adad0d76a623355848bdabaca307cd41dde3c750010c117004cd4d"
+    },
+    {
+      "kind": "lyric",
+      "id": "immersive",
+      "name": "沉浸",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/lyric/immersive.webp",
+      "download": "packages/lyric/immersive.json",
+      "size": 339,
+      "sha256": "f1ceb5980e0f7f564ace2a97df86689b4ec4a9be266d8a1ca8187997b94b716d"
+    },
+    {
+      "kind": "theme",
+      "id": "paper-moon",
+      "name": "纸月",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/theme/paper-moon.webp",
+      "download": "packages/theme/paper-moon.zip",
+      "size": 381,
+      "sha256": "736bf1fd1d5194abcf52079c0ae0ce2fa9aa320b7af89f5ae53956dbce717450"
+    },
+    {
+      "kind": "theme",
+      "id": "celadon",
+      "name": "青瓷",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/theme/celadon.webp",
+      "download": "packages/theme/celadon.zip",
+      "size": 379,
+      "sha256": "47ff4df31f52548d92c8a003db4e24e51c2806f9a3adc77fe9344dab6065f42c"
+    },
+    {
+      "kind": "theme",
+      "id": "midnight-ink",
+      "name": "夜墨",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/theme/midnight-ink.webp",
+      "download": "packages/theme/midnight-ink.zip",
+      "size": 378,
+      "sha256": "35b9548c9486fd0aac77ae20be887ea29be2de3ebb31198c5639c012ba3d1664"
+    },
+    {
+      "kind": "theme",
+      "id": "sakura-night",
+      "name": "绯夜",
+      "author": "MyTranscript",
+      "version": 1,
+      "preview": "previews/theme/sakura-night.webp",
+      "download": "packages/theme/sakura-night.zip",
+      "size": 382,
+      "sha256": "6b57a886f161df2170c8fb34ea33030b9093464a60debbf5bfabd1351250bf9e"
+    }
+  ]
+}

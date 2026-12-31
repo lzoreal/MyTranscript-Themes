@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "kind": "lyric",
+  "id": "expressive",
+  "name": "表现力",
+  "style": "expressive",
+  "follow_player": false,
+  "lyric_style": {
+    "layout": "split",
+    "align": "left",
+    "highlight": "word_sweep",
+    "effect": "none",
+    "effect_intensity": 0.0,
+    "sizes": {
+      "current": 1.28,
+      "other": 0.92
+    }
+  }
+}

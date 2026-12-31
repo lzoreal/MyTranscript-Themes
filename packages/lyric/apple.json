@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "kind": "lyric",
+  "id": "apple",
+  "name": "Apple",
+  "style": "apple",
+  "follow_player": false,
+  "lyric_style": {
+    "layout": "scroll",
+    "align": "center",
+    "highlight": "line",
+    "effect": "none",
+    "effect_intensity": 0.0,
+    "sizes": {
+      "current": 1.22,
+      "other": 0.88
+    }
+  }
+}

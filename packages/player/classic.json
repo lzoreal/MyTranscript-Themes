@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "player",
+  "id": "classic",
+  "name": "经典",
+  "style": "classic"
+}
